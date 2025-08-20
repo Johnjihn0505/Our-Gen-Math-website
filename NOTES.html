@@ -1,0 +1,169 @@
+<html>
+    <head>
+        <style>
+            body {
+                background-image: url('bg.jpg');
+                background-repeat: no-repeat;
+                background-size: cover;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                grid-auto-rows: minmax(auto, max-content);
+                gap: 20px;
+                padding: 15px;
+                margin: 0;
+                font-family: 'Arial', sans-serif;
+            }
+            div {
+                width: 100%;
+                padding: 15px;
+                box-shadow: 0 4px 8px rgba(0, 0, 255, 0.7);
+                border: 10px solid blue;
+                border-radius: 20px;
+                background-color: rgba(0, 0, 255, 0.5);
+                transition: transform 0.3s, box-shadow 0.3s;
+                position: relative;
+                box-sizing: border-box;
+                height: auto;
+            }
+            div:hover {
+                transform: scale(1.05);
+                box-shadow: 0 8px 16px rgba(0, 0, 255, 1);
+            }
+            h1 {
+                color: white;
+                text-align: center;
+                padding: 0;
+                font-size: 24px; 
+                margin-bottom: 15px;
+            }
+            p {
+                font-weight: bold;
+                color: whitesmoke;
+                font-size: 16px;
+                padding: 0;
+                margin: 0;
+            }
+            span {
+                font-size: 16px; 
+                color: #7AC6D2;
+            }
+            @media (max-width: 768px) {
+                body {
+                    grid-template-columns: 1fr;
+                    grid-auto-rows: auto;
+                    padding: 10px;
+                }
+                h1 {
+                    font-size: 20px;
+                }
+                p, span {
+                    font-size: 14px;
+                }
+            }
+        </style>
+        <title>Creative Study Notes</title>
+    </head>
+    <body>
+        <div>
+            <h1>Operations of Functions</h1>
+            <p>Ways to combine two functions using basic math operations.</p>
+            <h1>Relations</h1>
+            <p>Relationship between two quantities.</p>
+            <h1>Classifications of Relations</h1>
+            <p>One to one, one to many, many to one, many to many.</p>
+        </div> 
+        <div>
+            <h1>Functions a type of relation</h1>
+            <p><span>Ordered pair</span> value of each element in the domain (x) corresponds to EXACTLY ONE value in the range (y).</p>
+            <h1>Representation</h1>
+            <p>Ordered pair, table of value, mapping diagram, equation, and graph.</p>
+            <h1>Horizontal Line Test</h1>
+            <p>Used to determine if a function is one to many. <span>(x, y)</span></p>
+        </div> 
+        <div>
+            <h1>Vertical Line Test</h1>
+            <p>Used to determine if a graph is a <span>Function</span> or <span>Not</span>.</p>
+            <h1>Composition of Functions</h1>
+            <p>When the output of a function becomes the input of another.</p>
+            <p><span>Expressed as: (f o g)(x) = f(g(x))</span></p>
+            <h1>Rational Function</h1>
+            <p><span>f(x) = P(x)/Q(x)</span> > Polynomial Function.</p>
+            <p><span>Q(x) ≠ 0</span> (because division by 0 is undefined).</p>
+        </div> 
+        <div>
+            <h1>Domain and Range</h1>
+            <p><span>DOMAIN:</span> All real numbers <span>(x-values)</span> except those that make the denominator zero. <span>0{x/x ≠ ...}</span></p>
+            <p><span>RANGE:</span> All real numbers <span>(y-values)</span> that the function can take when <span>x = 0, R{y/y = ...}</span></p>
+            <h1>Domain of Rational Functions</h1>
+            <p>All real numbers (x-values) EXCEPT those values that make the denominator zero.</p>
+            <p><span>y = P(x)/Q(x)</span> > Polynomials <span>Q(x) ≠ 0</span></p>
+        </div>
+        <div>
+            <h1>Graphing Rational Functions</h1>
+            <img src="Graph.gif" alt="" style="max-width: 100%; height: auto;"> 
+        </div>
+        <div>
+            <h1>Rational Inequalities</h1>
+            <p>Not included (not part of the solution).</p>
+            <p><span>- ∞</span> ← negative infinity.</p>
+            <p>→ <span>+ ∞</span> positive infinity.</p>
+            <p><span>()</span> parenthesis.</p>
+            <p><span>< ></span> less than/greater than.</p>
+            <p><span>○</span> hollow circle.</p>
+            <br>
+            <p>Included (part of the solution).</p>
+            <p><span>[]</span> brackets.</p>
+            <p><span>≤ ≥</span> less than or equal to/greater than or equal to.</p>
+            <p><span>●</span> filled circle.</p>
+            <p><span>∪</span> Union (used to join two or more intervals).</p>
+        </div>
+        <div>
+            <h1>Piecewise Function</h1>
+            <p>A function that is defined by different rules over different domain intervals.</p>
+            <p><span>f(x):</span> - function A, if x ∈ interval a, - function B, if x ∈ interval b, - function C, if x ∈ interval.</p>
+            <h1>Inverse Function</h1>
+            <p>An inverse function essentially reverses the effect of the original function.</p>
+            <p>If <span>f(x) = y</span> then <span>f^-1 = x</span> "f inverse of x" <span>f^-1(x)</span></p>
+        </div>
+        <div>
+            <h1>Steps to find the inverse of a function:</h1>
+            <p>1. Replace f(x) with y.</p>
+            <p>2. Interchange the x and y.</p>
+            <p>3. Solve for y.</p>
+            <p>4. Replace y with f^-1(x).</p>
+            <br>
+            <img src="inve.png" style="max-width: 100%; height: auto;">
+        </div>
+        <div><h1>Exponential Function</h1>
+        <p>an exponential function takes the form.</p>
+        <br>
+        <p><span>f(x) = a(b^x)</span></p>
+        <p>where: <span>b > 0 ; b ≠ 1</span></p>
+        <br>
+        <p>* the base determines the behavior:</p>
+        <p>- if <span>b > 1</span> (exponential growth).</p>
+        <p>- if <span> 0 < b < 1</span>(exponential decay).</p>
+        <p>the initial value determines the y-intercept (when x = 0).</p>
+        </div>
+        <div>
+            <h1>Exponential growth</h1>
+            <br>
+            <img src="growth.png" style="max-width: 100%; height: auto;">
+        </div>
+        <div>
+            <h1>Exponential decay</h1>
+            <br>
+            <img src="decay.jpg" style="max-width: 100%; height: auto;">
+        </div>
+        <div>
+            <h1>Solving exponential Functions:</h1>
+            <p>* Using same base method:</p>
+            <br>
+            <p><span>2^x = 2^4</span></p>
+            <br>
+            <p>slice the base are the same, we equate both exponent</p>
+            <p><span>x = 4</span></p>
+            <img src="solve.png" style="max-width: 100%; height: auto;">
+        </div>
+    </body>
+</html>
